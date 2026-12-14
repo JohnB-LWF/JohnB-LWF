@@ -17,7 +17,7 @@ I'm a Cybersecurity student at Lackawanna College (Scranton, PA) with a strong f
 - Virtualization with VMware Workstation
 
 ### 📘 What I'm Reading
- - "A World Appears: A Journey Into Consciousness" by Michael Pollan
+ - "What Is Intelligence?: Lessons from AI About Evolution, Computing, and Minds" by Blaise Aguera y Arcas
 
 ### 🌐 My Website
 **https://johnbelcher.dev**
